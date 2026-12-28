@@ -1,4 +1,4 @@
-# 「12月20日」最高速度22.1M/S，2026年FreeClashVerge每天更新免费机场订阅节点链接  更新时间 2026-12-20 08:49:51
+# 「12月28日」最高速度21M/S，2026年FreeClashVerge每天更新免费机场订阅节点链接  更新时间 2026-12-28 11:39:59
 所有免费clash节点都爬取自网络，请勿用于非法用途 。节点地址：<a href="https://freeclashverge.github.io" target="_blank">点击跳转</a>
 
 ## clash使用教程：
@@ -9,23 +9,23 @@
 
 ### 免费Clash节点订阅链接
 
-- https://freeclashverge.github.io/uploads/2026/12/0-20261220.yaml
-- https://freeclashverge.github.io/uploads/2026/12/1-20261220.yaml
-- https://freeclashverge.github.io/uploads/2026/12/2-20261220.yaml
-- https://freeclashverge.github.io/uploads/2026/12/3-20261220.yaml
-- https://freeclashverge.github.io/uploads/2026/12/4-20261220.yaml
+- https://freeclashverge.github.io/uploads/2026/12/0-20261228.yaml
+- https://freeclashverge.github.io/uploads/2026/12/1-20261228.yaml
+- https://freeclashverge.github.io/uploads/2026/12/2-20261228.yaml
+- https://freeclashverge.github.io/uploads/2026/12/3-20261228.yaml
+- https://freeclashverge.github.io/uploads/2026/12/4-20261228.yaml
 
 ### 免费V2ray节点订阅链接
 
-- https://freeclashverge.github.io/uploads/2026/12/0-20261220.txt
-- https://freeclashverge.github.io/uploads/2026/12/1-20261220.txt
-- https://freeclashverge.github.io/uploads/2026/12/2-20261220.txt
-- https://freeclashverge.github.io/uploads/2026/12/3-20261220.txt
-- https://freeclashverge.github.io/uploads/2026/12/4-20261220.txt
+- https://freeclashverge.github.io/uploads/2026/12/0-20261228.txt
+- https://freeclashverge.github.io/uploads/2026/12/1-20261228.txt
+- https://freeclashverge.github.io/uploads/2026/12/2-20261228.txt
+- https://freeclashverge.github.io/uploads/2026/12/3-20261228.txt
+- https://freeclashverge.github.io/uploads/2026/12/4-20261228.txt
 
 ### 免费Sing-box节点订阅链接
 
-- https://freeclashverge.github.io/uploads/2026/12/20261220.json
+- https://freeclashverge.github.io/uploads/2026/12/20261228.json
 
 ## 更多Clash节点订阅 ：
 
